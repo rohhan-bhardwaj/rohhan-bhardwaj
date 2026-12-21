@@ -20,4 +20,4 @@ I'm a **Computer Science student at Simon Fraser University (SFU)** with an inte
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/rohhanbhardwaj)
+[LinkedIn](https://www.linkedin.com/in/rohhanbhardwaj) · [bhardwajrohhan38@gmail.com](mailto:bhardwajrohhan38@gmail.com)

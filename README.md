@@ -7,7 +7,6 @@ I'm a **Computer Science student at Simon Fraser University (SFU)** with an inte
 - [**Messaging Server**](https://github.com/rohhan-bhardwaj/messaging-server) — Concurrent C++ TCP server with chat rooms, private messages, SQLite message history, and integration tests.
 - [**Urban Spice**](https://github.com/rohhan-bhardwaj/restaurant-website) — Full-stack restaurant website with a dynamic menu, table reservations, and an admin dashboard using PHP and MySQL.
 - [**Campus Survival**](https://github.com/rohhan-bhardwaj/campus-survival-java-game) — Java desktop maze game with campus exploration, course progression, and gameplay tests.
-- [**Space Invader 2D**](https://github.com/rohhan-bhardwaj/space-invader-2d-game) — JavaScript arcade shooter built with HTML5 Canvas, collision detection, and multiple difficulty levels.
 
 ## Technical Skills
 
